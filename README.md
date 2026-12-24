@@ -55,7 +55,7 @@ The **Enterprise Generative AI Integration** market is estimated at **$24.5B–$
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation platform uniting 400+ enterprise SaaS/database integrations with LangChain AI agents, vector stores, and human-in-the-loop Slack/Teams approval gates.
@@ -171,4 +171,4 @@ Thank you for exploring **Awesome Enterprise Generative AI Integration**! If you
 
 ## ⚠️ Disclaimer
 
-This repository is a community-curated informational resource. Pricing, free tier limits, valuations, and GitHub star counts are subject to change over time. Always verify current terms and capabilities on each vendor's official website.
+This repository is a community-curated informational resource. Pricing, free tier limits, valuations, and GitHub Stars_Counts are subject to change over time. Always verify current terms and capabilities on each vendor's official website.
