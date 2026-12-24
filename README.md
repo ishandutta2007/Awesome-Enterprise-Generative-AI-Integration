@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir AIP (Artificial Intelligence Platform)](https://palantir.com)**  
-
-  Enterprise AI operating system binding commercial and open-weight LLMs directly to organizational Ontologies, live ERP/operational data, and granular role-based security governance.
-
-
-
-- **[OpenAI ChatGPT Enterprise & Enterprise API](https://openai.com)**  
-
-  Enterprise generative AI platform offering SOC 2 compliance, zero data retention agreements, SSO/SCIM provisioning, custom GPTs, and high-throughput API access to reasoning and multimodal models.
-
-
-
-- **[Anthropic Claude for Enterprise](https://anthropic.com)**  
-
-  Enterprise AI assistant and API platform renowned for large context windows, deep codebase/document synthesis, Artifacts, Model Context Protocol (MCP) connectors, and strict data privacy.
-
-
-
-- **[Google Gemini Enterprise & Vertex AI](https://google.com)**  
-
-  Enterprise AI platform integrating Gemini models natively into Google Workspace alongside Vertex AI Model Garden, Grounding with Google Search/enterprise data, and Agent Builder.
-
-
-
-- **[Amazon Bedrock](https://amazon.com)**  
-
-  Fully managed AWS service offering unified API access to leading foundation models, Knowledge Bases for RAG, Bedrock Guardrails, Agents, and private VPC deployment with IAM governance.
-
-
-
-- **[Cohere](https://cohere.com)**  
-
-  Enterprise-focused AI platform specializing in secure, private-cloud and VPC-deployable Command LLMs, Embed multilingual embeddings, and Rerank retrieval models for business workflows.
-
-
-
-- **[Writer](https://writer.com)**  
-
-  Full-stack enterprise generative AI platform featuring proprietary Palmyra LLMs, Knowledge Graph RAG, brand/compliance style guardrails, and no-code AI studio apps.
-
-
-
-- **[Glean](https://glean.com)**  
-
-  Enterprise AI work assistant and permission-aware search engine indexing 100+ workplace SaaS apps (Slack, Drive, Confluence, Jira, Salesforce) to deliver grounded answers and custom agents.
-
-
-
-- **[Dust.tt](https://dust.tt)**  
-
-  Enterprise platform for building custom AI assistants connected to internal company knowledge, structured databases, and APIs with granular workspace access controls.
-
-
-
-- **[Perplexity Enterprise Pro](https://perplexity.ai)**  
-
-  AI-powered enterprise research and answer engine uniting real-time web intelligence with internal file repositories, SOC 2 security, zero data retention, and verifiable citations.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Valuation / Market Cap) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Gemini Enterprise & Vertex AI](https://google.com)** | Enterprise AI platform integrating Gemini models natively into Google Workspace alongside Vertex AI Model Garden, Grounding with Google Search/enterprise data, and Agent Builder. | Workspace Business Starter **$7/user/mo** (annual); Gemini Enterprise Business **$21/seat/mo** | AI Studio free tier (**$0**): Flash/Flash-Lite models only, RPM/daily quotas, ~5,000 free Search grounding prompts/mo; GCP **$300 credit for 90 days** | **~$3.5T–$3.6T** market cap (Alphabet) |
+| **[Amazon Bedrock](https://amazon.com)** | Fully managed AWS service offering unified API access to leading foundation models, Knowledge Bases for RAG, Bedrock Guardrails, Agents, and private VPC deployment with IAM governance. | On-demand pay-as-you-go from **~$0.035/1M input tokens** (e.g., Amazon Nova Micro/Lite); 50% off Batch mode | No permanent Bedrock free tier; AWS Free Tier covers **1M Lambda reqs/mo** & S3; limited-time promotional/hackathon credits for testing | **~$2.92T–$2.95T** market cap (Amazon) |
+| **[Anthropic Claude for Enterprise](https://anthropic.com)** | Enterprise AI assistant and API platform renowned for large context windows, deep codebase/document synthesis, Artifacts, Model Context Protocol (MCP) connectors, and strict data privacy. | Pro **$20/mo** ($17/mo annual); Team **$20/seat/mo** (annual); Enterprise **~$20/seat/mo** + API usage (20+ seats) | Free forever (**$0**) with dynamic rolling **5-hour & weekly usage caps** (defaults to Sonnet models) | **~$1.8T–$2.0T+** market cap (Nasdaq: ANT) |
+| **[OpenAI ChatGPT Enterprise & Enterprise API](https://openai.com)** | Enterprise generative AI platform offering SOC 2 compliance, zero data retention agreements, SSO/SCIM provisioning, custom GPTs, and high-throughput API access to reasoning and multimodal models. | Plus **$20/mo**; Business **$20/user/mo** (annual) / $25 monthly; Enterprise **~$60/user/mo** est. | Free forever (**$0**) with baseline model access and dynamic rolling **5-hour message caps** | **~$500B+** valuation |
+| **[Palantir AIP (Artificial Intelligence Platform)](https://palantir.com)** | Enterprise AI operating system binding commercial and open-weight LLMs directly to organizational Ontologies, live ERP/operational data, and granular role-based security governance. | Free Developer Tier (**$0**); Production enterprise contracts custom-quoted via AIP Bootcamps | Free forever Developer Tier (**$0**) with hard-coded Control Panel resource/capacity caps (no overage charges) | **~$430B–$497B** market cap |
+| **[Perplexity Enterprise Pro](https://perplexity.ai)** | AI-powered enterprise research and answer engine uniting real-time web intelligence with internal file repositories, SOC 2 security, zero data retention, and verifiable citations. | Pro **$20/mo** ($16.67/mo annual); Enterprise Pro **$40/seat/mo** ($400/seat/yr) | Free forever (**$0**): unlimited basic searches, **3 Pro Searches/day**, **1 Deep Research query/month**, auto model selection | **~$35B** valuation |
+| **[Cohere](https://cohere.com)** | Enterprise-focused AI platform specializing in secure, private-cloud and VPC-deployable Command LLMs, Embed multilingual embeddings, and Rerank retrieval models for business workflows. | Production API from **$0.0375/1M input & $0.15/1M output tokens** (Command R7B); Command R **$0.15/$0.60 per 1M tokens** | Free Trial API key (**$0**): capped at **20 RPM** (chat) and **1,000 API calls/month** (non-commercial only) | **~$20.5B–$25B** valuation |
+| **[Glean](https://glean.com)** | Enterprise AI work assistant and permission-aware search engine indexing 100+ workplace SaaS apps (Slack, Drive, Confluence, Jira, Salesforce) to deliver grounded answers and custom agents. | Enterprise Flex Seats **~$25–$50+/user/mo** (annual contracts typically start **~$30K–$60K/yr**) | No self-serve free tier or free public trial; sales-led demo and **paid Proof of Concept (POC)** | **~$7.2B** valuation |
+| **[Writer](https://writer.com)** | Full-stack enterprise generative AI platform featuring proprietary Palmyra LLMs, Knowledge Graph RAG, brand/compliance style guardrails, and no-code AI studio apps. | Starter **$29/user/mo** (annual) or **$39/user/mo** (monthly); Enterprise custom-quoted | **14-day free trial** (no credit card) of Starter tier: max **5 users**, **1–50 GB** Knowledge Graph storage, up to **3 connectors** | **~$1.9B** valuation |
+| **[Dust.tt](https://dust.tt)** | Enterprise platform for building custom AI assistants connected to internal company knowledge, structured databases, and APIs with granular workspace access controls. | Pro **$24/seat/mo** (annual) or **$30/seat/mo** (monthly) with 8,000 credits/seat/mo | **500 lifetime free credits** (one-time, no card) + **14–15 day free Pro trial** (8,000 credits/seat/mo, 1 GB storage/user) | **~$60M+** total funding (Series B; valuation undisclosed) |
 
 
 
